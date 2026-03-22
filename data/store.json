@@ -1,0 +1,64 @@
+{
+  "clients": [
+    {
+      "id": "client-1",
+      "company_name": "Northstar Logistics Pvt Ltd",
+      "country": "India",
+      "entity_type": "Private Limited"
+    },
+    {
+      "id": "client-2",
+      "company_name": "Maple Ridge Advisory Inc",
+      "country": "Canada",
+      "entity_type": "Corporation"
+    },
+    {
+      "id": "client-3",
+      "company_name": "BlueHarbor Trading LLC",
+      "country": "UAE",
+      "entity_type": "LLC"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "client_id": "client-1",
+      "title": "GST Monthly Return",
+      "description": "File GSTR-3B for February",
+      "category": "Tax Filing",
+      "due_date": "2026-03-10",
+      "status": "Completed",
+      "priority": "High"
+    },
+    {
+      "id": "task-2",
+      "client_id": "client-1",
+      "title": "Board Resolution Update",
+      "description": "Upload signed board resolution to registry",
+      "category": "Corporate Compliance",
+      "due_date": "2026-04-15",
+      "status": "Pending",
+      "priority": "Medium"
+    },
+    {
+      "id": "task-3",
+      "client_id": "client-2",
+      "title": "T2 Corporate Tax Return",
+      "description": "Prepare and submit annual return",
+      "category": "Tax Filing",
+      "due_date": "2026-01-20",
+      "status": "Completed",
+      "priority": "High"
+    },
+    {
+      "id": "task-4",
+      "client_id": "client-3",
+      "title": "VAT Reconciliation",
+      "description": "Match all VAT entries for Q1",
+      "category": "Reconciliation",
+      "due_date": "2026-03-25",
+      "status": "Pending",
+      "priority": "Low"
+    }
+  ]
+}
